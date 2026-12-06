@@ -101,8 +101,7 @@ The median falls steadily with age. The *average* price shows a small bump at 5 
 │   ├── 01_bronze_ingestion
 │   ├── 02_profile_bronze
 │   ├── 03_silver_cleaning
-│   └── 04_gold_aggregations
-├── data/sample/  
+│   └── 04_gold_aggregations 
 └── docs/       
 ```
 
