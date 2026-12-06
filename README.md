@@ -61,6 +61,7 @@ A separate exploration notebook checks missing values, distinct categorical valu
 
 ### 5. Orchestration
 A Databricks Job (`used_cars_medallion_pipeline`) runs three dependent serverless tasks: `bronze` → `silver` → `gold`.
+![Databricks Job graph](docs/job_graph.png)
 
 ## Data quality findings
 
@@ -93,7 +94,6 @@ Median asking price by vehicle age (age is measured against 2019, the latest yea
 The median falls steadily with age. The *average* price shows a small bump at 5 years (£18,062 vs £17,801 at 4 years), which is why Gold reports the median alongside the mean.
 
 ## Repository structure
-Adjust to match your repo.
 
 ```
 ├── README.md
